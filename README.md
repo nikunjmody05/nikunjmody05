@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F0C29,50:302B63,100:24243E&text=NIKUNJ%20MODY&fontColor=F5F3FF&fontSize=62&fontAlignY=40&desc=AI%20%C2%B7%20Data%20%C2%B7%20Full-stack&descAlignY=62&descSize=18&descColor=B388FF&animation=twinkling" width="100%" alt="Nikunj Mody banner"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F172A,50:0F766E,100:2DD4BF&text=NIKUNJ%20MODY&fontColor=F5F3FF&fontSize=62&fontAlignY=40&desc=AI%20%C2%B7%20Data%20%C2%B7%20Full-stack&descAlignY=62&descSize=18&descColor=99F6E4&animation=twinkling" width="100%" alt="Nikunj Mody banner"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=B388FF&center=true&vCenter=true&width=760&lines=I+build+systems%2C+then+try+to+break+them;Self-healing+security+%C2%B7+ML+%C2%B7+Analytics;AI+%26+Data+Science+%C2%B7+K.+J.+Somaiya+%C2%B7+Class+of+2027" alt="Typing animation" />
@@ -24,7 +24,6 @@
 | 🛡️ **Self-Healing Network Security** | **98.90%** accuracy · **95.63%** recall | 2,000 held-out flows from 9.17M |
 | 💸 **Revenue Leakage Detection** | **99K+** orders reconciled · **23** sellers flagged | Public e-commerce dataset |
 | 🧾 **AuditLens** | **1,795** control exceptions surfaced | 50K+ synthetic transactions |
-| 🔎 **Rate My GitHub** | Five explainable scores from live GitHub data | Any public profile |
 | 🛒 **UNISELL** | 18 pages · 60 seeded listings · no frameworks | Live on GitHub Pages |
 
 </div>
@@ -39,6 +38,8 @@
 
 A detect → verify → respond pipeline for network attacks, with file-integrity recovery and a six-stage attack simulation.
 
+<img src="pipelines/self-healing.svg" width="100%" alt="Self-healing pipeline"/>
+
 - ✅ **Worked:** Random Forest detection, SHA-256 integrity manifests, and a restore path that refused a tampered backup. The simulated campaign is validated by 53 unit tests.
 - ❌ **Didn't work:** The Q-learning response policy scored **11,420** against a baseline's **11,550**. I froze it, benchmarked it and wrote down why it lost.
 
@@ -50,6 +51,8 @@ A detect → verify → respond pipeline for network attacks, with file-integrit
 <br/>
 
 Order-level reconciliation of payments against expected amounts, with rule-based checks and anomaly ranking.
+
+<img src="pipelines/revenue-leakage.svg" width="100%" alt="Revenue leakage pipeline"/>
 
 - Every threshold is documented in code, so each check can be re-run and adjusted.
 - Isolation Forest ranks the most unusual 3% of orders for review.
@@ -63,20 +66,11 @@ Order-level reconciliation of payments against expected amounts, with rule-based
 
 Automated risk checks over synthetic enterprise data: segregation of duties, duplicates, dormant accounts and more.
 
+<img src="pipelines/auditlens.svg" width="100%" alt="AuditLens pipeline"/>
+
 - An independent SQL layer was reconciled against the Python engine, which caught logic errors in both.
 
 `Python` `SQL` `SQLite` `Streamlit` · [**Repo →**](https://github.com/nikunjmody05/auditlens)
-</details>
-
-<details>
-<summary><b>🔎 Rate My GitHub</b></summary>
-<br/>
-
-A profile analyzer that writes roasts from real repo data.
-
-- Gemini writes the text only. Every score is calculated in code, and the stats still show if the model call fails.
-
-`Next.js` `TypeScript` `GitHub REST API` `Gemini API`
 </details>
 
 <details>
@@ -84,6 +78,8 @@ A profile analyzer that writes roasts from real repo data.
 <br/>
 
 A student marketplace in vanilla JavaScript: buy, rent, exchange and donate listings, with rental booking that blocks double-booking.
+
+<img src="pipelines/unisell.svg" width="100%" alt="UNISELL pipeline"/>
 
 `HTML` `CSS` `JavaScript` · [**Live →**](https://nikunjmody05.github.io/UNISELL/)
 </details>
@@ -102,9 +98,17 @@ A student marketplace in vanilla JavaScript: buy, rent, exchange and donate list
 
 ## 🧭 How I work
 
-- I test my own output before I trust it. The LLM never invents a number in Rate My GitHub.
+- I test my own output before I trust it.
 - The security comparison is reported even where it loses.
 - I write the limits down next to the results.
+
+<br/>
+
+## 🌱 Currently learning
+
+- Agentic AI
+- AI systems
+- Cybersecurity: network threat detection
 
 <br/>
 
@@ -115,6 +119,6 @@ A student marketplace in vanilla JavaScript: buy, rent, exchange and donate list
 [![Email](https://img.shields.io/badge/Email-nikunjmody0505%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nikunjmody0505@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nikunj_Mody-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nikunj-mody-450422192/)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:24243E,50:302B63,100:0F0C29" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0F172A,50:0F766E,100:2DD4BF" width="100%" alt="footer"/>
 
 </div>
