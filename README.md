@@ -1,14 +1,12 @@
 <div align="center">
 
-<img src="banner.svg" width="100%" alt="Nikunj Mody banner"/>
+<img src="hi.svg" width="520" alt="Hi, I'm Nikunj Mody"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=C084FC&center=true&vCenter=true&width=760&lines=I+build+systems%2C+then+try+to+break+them;Self-healing+security+%C2%B7+ML+%C2%B7+Analytics;AI+%26+Data+Science+%C2%B7+K.+J.+Somaiya+%C2%B7+Class+of+2027" alt="Typing animation" />
-</a>
+AI &amp; Data Science · K. J. Somaiya · Class of 2027
 
 </div>
 
----
+<br/>
 
 ## 🛠 Results
 
