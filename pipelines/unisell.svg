@@ -1,19 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="150" viewBox="0 0 1000 150">
-<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#2DD4BF"/></marker></defs>
-<rect width="1000" height="150" rx="14" fill="#0F172A"/>
-<rect x="25" y="40" width="200" height="72" rx="10" fill="#1E293B" stroke="#2DD4BF" stroke-width="1.5"/>
-<text x="125.0" y="70" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#F1F5F9">Listings</text>
-<text x="125.0" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">buy / rent / exchange</text>
-<line x1="231" y1="76.0" x2="267" y2="76.0" stroke="#2DD4BF" stroke-width="2" marker-end="url(#a)"/>
-<rect x="275" y="40" width="200" height="72" rx="10" fill="#1E293B" stroke="#2DD4BF" stroke-width="1.5"/>
-<text x="375.0" y="70" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#F1F5F9">Search + filters</text>
-<text x="375.0" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">rule-based NL search</text>
-<line x1="481" y1="76.0" x2="517" y2="76.0" stroke="#2DD4BF" stroke-width="2" marker-end="url(#a)"/>
-<rect x="525" y="40" width="200" height="72" rx="10" fill="#1E293B" stroke="#2DD4BF" stroke-width="1.5"/>
-<text x="625.0" y="70" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#F1F5F9">Booking + checkout</text>
-<text x="625.0" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">double-booking blocked</text>
-<line x1="731" y1="76.0" x2="767" y2="76.0" stroke="#2DD4BF" stroke-width="2" marker-end="url(#a)"/>
-<rect x="775" y="40" width="200" height="72" rx="10" fill="#1E293B" stroke="#2DD4BF" stroke-width="1.5"/>
-<text x="875.0" y="70" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#F1F5F9">GA4 + Clarity</text>
-<text x="875.0" y="92" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94A3B8">funnel tracking</text>
+<defs>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#C084FC"/></marker>
+<style>
+.flow{stroke:#A78BFA;stroke-width:2.5;stroke-dasharray:8 6;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-28}}
+.t{font-family:Segoe UI,Arial,sans-serif;text-anchor:middle}
+</style></defs>
+<rect width="1000" height="150" rx="14" fill="#1E1B4B"/>
+<rect x="25" y="40" width="200" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
+<text class="t" x="125.0" y="71" font-size="16" font-weight="700" fill="#F5F3FF">Listings</text>
+<text class="t" x="125.0" y="92" font-size="13" fill="#C4B5FD">buy / rent / exchange</text>
+<rect x="275" y="40" width="200" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
+<text class="t" x="375.0" y="71" font-size="16" font-weight="700" fill="#F5F3FF">Search + filters</text>
+<text class="t" x="375.0" y="92" font-size="13" fill="#C4B5FD">rule-based NL search</text>
+<rect x="525" y="40" width="200" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
+<text class="t" x="625.0" y="71" font-size="16" font-weight="700" fill="#F5F3FF">Booking + checkout</text>
+<text class="t" x="625.0" y="92" font-size="13" fill="#C4B5FD">double-booking blocked</text>
+<rect x="775" y="40" width="200" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
+<text class="t" x="875.0" y="71" font-size="16" font-weight="700" fill="#F5F3FF">GA4 + Clarity</text>
+<text class="t" x="875.0" y="92" font-size="13" fill="#C4B5FD">funnel tracking</text>
+<line class="flow" x1="231" y1="76.0" x2="267" y2="76.0" marker-end="url(#a)"/>
+<circle r="5" cy="76.0" fill="#F5D0FE" cx="231"><animate attributeName="cx" from="231" to="267" dur="1.6s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.0s" repeatCount="indefinite"/></circle>
+<line class="flow" x1="481" y1="76.0" x2="517" y2="76.0" marker-end="url(#a)"/>
+<circle r="5" cy="76.0" fill="#F5D0FE" cx="481"><animate attributeName="cx" from="481" to="517" dur="1.6s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
+<line class="flow" x1="731" y1="76.0" x2="767" y2="76.0" marker-end="url(#a)"/>
+<circle r="5" cy="76.0" fill="#F5D0FE" cx="731"><animate attributeName="cx" from="731" to="767" dur="1.6s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
 </svg>
