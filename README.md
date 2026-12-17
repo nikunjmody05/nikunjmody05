@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:1E1B4B,50:6D28D9,100:C084FC&text=NIKUNJ%20MODY&fontColor=F5F3FF&fontSize=64&fontAlignY=42&desc=AI%20%C2%B7%20Data%20%C2%B7%20Full-stack&descAlignY=66&descSize=18&descColor=E9D5FF&animation=fadeIn" width="100%" alt="Nikunj Mody banner"/>
+<img src="banner.svg" width="100%" alt="Nikunj Mody banner"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=C084FC&center=true&vCenter=true&width=760&lines=I+build+systems%2C+then+try+to+break+them;Self-healing+security+%C2%B7+ML+%C2%B7+Analytics;AI+%26+Data+Science+%C2%B7+K.+J.+Somaiya+%C2%B7+Class+of+2027" alt="Typing animation" />
