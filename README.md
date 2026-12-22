@@ -119,6 +119,15 @@ HTML, CSS, JavaScript · [Live](https://nikunjmody05.github.io/UNISELL/)
 
 ---
 
+### 🌐 Portfolio
+
+Explore my projects in data engineering, machine learning,
+analytics and software development.
+
+[Visit my interactive portfolio →](https://nikunjmody.pages.dev/)
+
+---
+
 # 🤝 Connect With Me
 
 <p align="center">
