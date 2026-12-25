@@ -14,6 +14,7 @@
 
 | Project | Result | Measured on |
 |:--|:--|:--|
+| FinSight AI | 9 of 9 answerable questions retrieved the correct page in the top five | 10-question test over a 7-page document |
 | Self-Healing Network Security | 98.90% accuracy, 95.63% recall | 2,000 held-out flows from 9.17M |
 | Revenue Leakage Detection | 99K+ orders reconciled, 23 sellers flagged | Public e-commerce dataset |
 | AuditLens | 1,795 control exceptions surfaced | 50K+ synthetic transactions |
@@ -22,6 +23,16 @@
 ---
 
 ## 🧠 Projects, including what broke
+
+### 📄 FinSight AI
+ 
+Document question answering that answers only from an uploaded document and cites the page for each answer.
+ 
+- Hybrid retrieval combines dense embeddings with TF-IDF, fused with Reciprocal Rank Fusion. It averages 14.49 ms.
+- Gemini answers were checked by hand on 10 of 10 test questions, with a 1.54 s average generation time.
+- 40 automated tests cover the pipeline, using mocked LLM providers.
+ 
+Python, FastAPI, React, TypeScript, Gemini API, Sentence-Transformers, TF-IDF · [Repo](https://github.com/nikunjmody05/finsight-ai)
 
 ### 🛡️ Self-Healing Network Security System
 
