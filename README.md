@@ -25,13 +25,15 @@
 ## 🧠 Projects, including what broke
 
 ### 📄 FinSight AI
- 
+
 Document question answering that answers only from an uploaded document and cites the page for each answer.
- 
+
+<p align="center"><img src="pipelines/finsight.svg" width="100%" alt="FinSight AI pipeline"/></p>
+
 - Hybrid retrieval combines dense embeddings with TF-IDF, fused with Reciprocal Rank Fusion. It averages 14.49 ms.
 - Gemini answers were checked by hand on 10 of 10 test questions, with a 1.54 s average generation time.
 - 40 automated tests cover the pipeline, using mocked LLM providers.
- 
+
 Python, FastAPI, React, TypeScript, Gemini API, Sentence-Transformers, TF-IDF · [Repo](https://github.com/nikunjmody05/finsight-ai)
 
 ### 🛡️ Self-Healing Network Security System
