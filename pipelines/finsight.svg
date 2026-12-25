@@ -27,4 +27,8 @@
 <line class="flow" x1="584" y1="76" x2="601" y2="76" marker-end="url(#a)"/>
 <line class="flow" x1="769" y1="76" x2="786" y2="76" marker-end="url(#a)"/>
 <text class="t" x="500" y="132" font-size="13" fill="#E9D5FF">Measured: 9 of 9 answerable questions retrieved the correct page in the top five</text>
+<circle r="5" cy="76" fill="#F5D0FE" cx="214"><animate attributeName="cx" from="214" to="231" dur="1.6s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle r="5" cy="76" fill="#F5D0FE" cx="399"><animate attributeName="cx" from="399" to="416" dur="1.6s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
+<circle r="5" cy="76" fill="#F5D0FE" cx="584"><animate attributeName="cx" from="584" to="601" dur="1.6s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle r="5" cy="76" fill="#F5D0FE" cx="769"><animate attributeName="cx" from="769" to="786" dur="1.6s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="1.2s" repeatCount="indefinite"/></circle>
 </svg>
