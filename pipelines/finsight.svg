@@ -7,28 +7,30 @@
 .t{font-family:Segoe UI,Arial,sans-serif;text-anchor:middle}
 </style></defs>
 <rect width="1000" height="150" rx="14" fill="#1E1B4B"/>
-<rect x="50" y="40" width="160" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
-<text class="t" x="130.0" y="71" font-size="16" font-weight="700" fill="#F5F3FF">Document</text>
-<text class="t" x="130.0" y="92" font-size="13" fill="#C4B5FD">page-level chunks</text>
-<rect x="235" y="40" width="160" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
-<text class="t" x="315.0" y="71" font-size="16" font-weight="700" fill="#F5F3FF">Hybrid retrieval</text>
-<text class="t" x="315.0" y="92" font-size="13" fill="#C4B5FD">MiniLM + TF-IDF</text>
-<rect x="420" y="40" width="160" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
-<text class="t" x="500.0" y="71" font-size="16" font-weight="700" fill="#F5F3FF">Rank fusion</text>
-<text class="t" x="500.0" y="92" font-size="13" fill="#C4B5FD">RRF, k = 60</text>
-<rect x="605" y="40" width="160" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
-<text class="t" x="685.0" y="71" font-size="16" font-weight="700" fill="#F5F3FF">Answer</text>
-<text class="t" x="685.0" y="92" font-size="13" fill="#C4B5FD">Gemini, or sources only</text>
-<rect x="790" y="40" width="160" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
-<text class="t" x="870.0" y="71" font-size="16" font-weight="700" fill="#F5F3FF">Citation check</text>
-<text class="t" x="870.0" y="92" font-size="13" fill="#C4B5FD">page-validated</text>
-<line class="flow" x1="214" y1="76" x2="231" y2="76" marker-end="url(#a)"/>
-<line class="flow" x1="399" y1="76" x2="416" y2="76" marker-end="url(#a)"/>
-<line class="flow" x1="584" y1="76" x2="601" y2="76" marker-end="url(#a)"/>
-<line class="flow" x1="769" y1="76" x2="786" y2="76" marker-end="url(#a)"/>
+
+<rect width="1000" height="150" rx="14" fill="#1E1B4B"/>
+<rect x="50" y="40" width="140" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
+<text class="t" x="120.0" y="71" font-size="15" font-weight="700" fill="#F5F3FF">Document</text>
+<text class="t" x="120.0" y="92" font-size="12" fill="#C4B5FD">page-level chunks</text>
+<rect x="240" y="40" width="140" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
+<text class="t" x="310.0" y="71" font-size="15" font-weight="700" fill="#F5F3FF">Hybrid retrieval</text>
+<text class="t" x="310.0" y="92" font-size="12" fill="#C4B5FD">MiniLM + TF-IDF</text>
+<rect x="430" y="40" width="140" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
+<text class="t" x="500.0" y="71" font-size="15" font-weight="700" fill="#F5F3FF">Rank fusion</text>
+<text class="t" x="500.0" y="92" font-size="12" fill="#C4B5FD">RRF, k = 60</text>
+<rect x="620" y="40" width="140" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
+<text class="t" x="690.0" y="71" font-size="15" font-weight="700" fill="#F5F3FF">Answer</text>
+<text class="t" x="690.0" y="92" font-size="12" fill="#C4B5FD">Gemini, or sources only</text>
+<rect x="810" y="40" width="140" height="72" rx="12" fill="#2E1065" stroke="#A78BFA" stroke-width="1.5"/>
+<text class="t" x="880.0" y="71" font-size="15" font-weight="700" fill="#F5F3FF">Citation check</text>
+<text class="t" x="880.0" y="92" font-size="12" fill="#C4B5FD">page-validated</text>
+<line class="flow" x1="196" y1="76" x2="234" y2="76" marker-end="url(#a)"/>
+<line class="flow" x1="386" y1="76" x2="424" y2="76" marker-end="url(#a)"/>
+<line class="flow" x1="576" y1="76" x2="614" y2="76" marker-end="url(#a)"/>
+<line class="flow" x1="766" y1="76" x2="804" y2="76" marker-end="url(#a)"/>
 <text class="t" x="500" y="132" font-size="13" fill="#E9D5FF">Measured: 9 of 9 answerable questions retrieved the correct page in the top five</text>
-<circle r="5" cy="76" fill="#F5D0FE" cx="214"><animate attributeName="cx" from="214" to="231" dur="1.6s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.0s" repeatCount="indefinite"/></circle>
-<circle r="5" cy="76" fill="#F5D0FE" cx="399"><animate attributeName="cx" from="399" to="416" dur="1.6s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
-<circle r="5" cy="76" fill="#F5D0FE" cx="584"><animate attributeName="cx" from="584" to="601" dur="1.6s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
-<circle r="5" cy="76" fill="#F5D0FE" cx="769"><animate attributeName="cx" from="769" to="786" dur="1.6s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle r="5" cy="76" fill="#F5D0FE" cx="196"><animate attributeName="cx" from="196" to="234" dur="1.6s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.0s" repeatCount="indefinite"/></circle>
+<circle r="5" cy="76" fill="#F5D0FE" cx="386"><animate attributeName="cx" from="386" to="424" dur="1.6s" begin="0.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.4s" repeatCount="indefinite"/></circle>
+<circle r="5" cy="76" fill="#F5D0FE" cx="576"><animate attributeName="cx" from="576" to="614" dur="1.6s" begin="0.8s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="0.8s" repeatCount="indefinite"/></circle>
+<circle r="5" cy="76" fill="#F5D0FE" cx="766"><animate attributeName="cx" from="766" to="804" dur="1.6s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="1.6s" begin="1.2s" repeatCount="indefinite"/></circle>
 </svg>
